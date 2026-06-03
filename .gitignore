@@ -1,0 +1,23 @@
+# env
+.env
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# db
+db.sqlite3
+
+# media uploads (optional for demo)
+media/
+
+# static
+staticfiles/
+
+# venv
+venv/
+
+# logs
+*.log
