@@ -32,11 +32,11 @@ DEBUG = os.getenv(
     "False"
 ) == "True"
 
-ALLOWED_HOSTS = os.getenv(
-    "ALLOWED_HOSTS",
-    ""
-).split(",")
-
+ALLOWED_HOSTS = [
+    "police-system-0nm8.onrender.com",
+    "localhost",
+    "127.0.0.1",
+]
 
 # Application definition
 
